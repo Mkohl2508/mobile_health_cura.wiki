@@ -1,4 +1,3 @@
-# Cura - Wound Documentation  
 MWP Wahlpflichtmodul MC/HC  
 Mobile Applications for Public Health WiSe 21/21  
 

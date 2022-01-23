@@ -1,6 +1,6 @@
 The front-end was created with Flutter, while the back-end uses Firebase. It has been implemented a sign in for the user, the user can add patients, rooms, wounds and wound entries. The user can access patient data, read notifications, mark them as in progress and mark them as done. The notifications are triggered by the passage of time. This is also displayed in the following use-case diagram.
 
-[]
+[[https://github.com/Mkohl2508/mobile_health_cura/blob/main/Documentation/Diagrams/Github_Wiki/user_guide.png]]
 
 In the following a detailed description of each screen and how the user can interact with it is given.
 
@@ -41,4 +41,5 @@ Through this screen the user can add a new wound. It always takes the current da
 On this screen a new wound entry can be added. For that the user has to enter a picture of the wound, the pain level of the patient, if the wound is open or closed, how long, wide and deep the wound is, what the wound edge looks like, if the wound smells odd and what the wound exudate looks like. The entry gets added to the database with the current date when the user taps the ‘Save’ button at the bottom of the screen. If one of the fields has not been filled the user gets a message with the fields that are missing.
 
 In the following the above described screens are shown.
- []
+
+[[https://github.com/Mkohl2508/mobile_health_cura/blob/main/Documentation/Diagrams/Github_Wiki/user_guide_2.png]]

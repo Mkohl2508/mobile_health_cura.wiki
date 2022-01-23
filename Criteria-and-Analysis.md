@@ -40,4 +40,4 @@ To help with taking care of the wound and keep the documentation complete the nu
 | The size of the wound has not decreased in the last week   | The size of the wound has not decreased in the last week. Please check if the treatment of the wound should be changed.   |
 | The odor of the wound has been marked as odd the day before   | The odor of the wound had been marked odd yesterday. Please check if the wound still smells odd.   |
 
-[]
+[[https://github.com/Mkohl2508/mobile_health_cura/blob/main/Documentation/Diagrams/Github_Wiki/criteria_notification.png]]

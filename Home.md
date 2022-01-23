@@ -1,9 +1,12 @@
+[[https://github.com/Mkohl2508/mobile_health_cura/blob/main/Documentation/Diagrams/Github_Wiki/cura_header.png]]
+
 MWP Wahlpflichtmodul MC/HC  
 Mobile Applications for Public Health WiSe 21/21  
 
 
 
 ***
+[[https://github.com/Mkohl2508/mobile_health_cura/blob/main/Documentation/Diagrams/Github_Wiki/HTW_logo.png]]
 
 **Gruppenmitglieder:**  
 Marlon Kohlberger (s0559488)  

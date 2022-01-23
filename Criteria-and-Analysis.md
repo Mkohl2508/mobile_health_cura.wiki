@@ -1,6 +1,6 @@
 This section provides information about the chosen criteria, how the data can be analysed and the notification included in the app.
 
-### Criteria
+## Criteria
 
 To find important criteria several papers and documentation have been analyzed [5] [6] [7] [8]. The decided on criteria is displayed in the table below. The class diagram for further information can be seen in appendix C. To make the documentation process easier, faster and to avoid confusion as many entries as possible have fixed answers.
 
@@ -21,7 +21,7 @@ To find important criteria several papers and documentation have been analyzed [
 | exudate       | serous  <br>  sanguineos  <br>  sersanguinous  <br> purulent  |        |
 | photograph       | -       |        |
 
-### Analysis
+## Analysis
 
 To better assess the healing progress of the wound the following things are supposed to be analyzed:
 Size of the wound over time
@@ -29,7 +29,7 @@ Size of the wound over time
 * The size of the wound over time
 * The level of pain over time
 
-### Notification
+## Notification
 To help with taking care of the wound and keep the documentation complete the nurses get notifications if they need to check up on a wound. The notification should display the patient name and the location of the wound that needs checking. The nurses can mark the notification as in progress so that the work is not done twice and as done. Below is an example of what a notification could look like. They get notifications when:
 
 | Reason for the notification  | Text that should be displayed |

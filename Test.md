@@ -1,1 +1,0 @@
-[[https://github.com/Mkohl2508/mobile_health_cura/blob/main/Documentation/Diagrams/png/Use_case_register.png|ALT TEXT]]
